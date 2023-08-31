@@ -22,7 +22,7 @@
 ### <u>Schema</u>
 [Source](https://anndata.readthedocs.io/en/latest/tutorials/notebooks/getting-started.html)
 
-![Structure of the AnnData object](https://anndata.readthedocs.io/en/latest/index.html)
+![anndata_schema](https://github.com/ChrisKoll/Master-Internship/assets/57948805/f74af8a8-5792-4fbf-84da-fbae27ebad15)
 
 ### <u>Working with AnnData</u>
 
